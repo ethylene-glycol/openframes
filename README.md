@@ -8,7 +8,8 @@ OpenFrames is not endorsed by any of the manufacturers listed. Some depictions o
 
 ## Useful Frame Lineups
 To browse the entire OpenFrames lineup, continue to [Docs/Lineups.md](Docs/Lineups.md).
-### [Apple iPhone](Docs/Lineups/Apple/iPhone.md)
+- ### [Apple iPhone](Docs/Lineups/Apple/iPhone.md)
+- ### [Google Pixel](Docs/Lineups/Google/Pixel.md)
 
 ## Legal
 Legal notices are listed in [Docs/Lineups.md](Docs/Lineups.md).
