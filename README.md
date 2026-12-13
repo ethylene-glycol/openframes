@@ -13,3 +13,6 @@ To browse the entire OpenFrames lineup, continue to [Docs/Lineups.md](Docs/Lineu
 
 ## Legal
 Legal notices are listed in [Docs/Lineups.md](Docs/Lineups.md).
+
+## Contributing
+[Click here](Docs/Design%20Guide.md) to open the design guide.
